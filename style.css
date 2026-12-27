@@ -126,6 +126,9 @@ h3 { font-size: 19px; line-height: 1.35; }
 .apps .installs { color: var(--ink); font-weight: 600; }
 .stores { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .stores a { padding: 4px 0; }
+.certs li { display: grid; grid-template-columns: minmax(0, 1fr) 130px 190px; gap: 2px 24px; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--line); }
+.certs p { color: var(--soft); }
+.certs .cert { color: var(--ink); font-weight: 600; }
 .note { color: var(--soft); font-size: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
 
 h2 + .lead { margin: -14px 0 28px; }
@@ -146,6 +149,8 @@ footer { color: var(--soft); font-size: 14px; border-top: 1px solid var(--line);
   .apps li { grid-template-columns: minmax(0, 1fr) auto; }
   .apps li > p:nth-of-type(1), .stores { grid-column: 1 / -1; }
   .apps .installs { grid-row: 1; grid-column: 2; }
+  .certs li { grid-template-columns: auto minmax(0, 1fr); gap: 2px 14px; }
+  .certs .cert { grid-column: 1 / -1; }
   .axis, .job summary { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .scale { display: none; }
   .lane { height: 12px; }
