@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Hossam Atef, senior mobile engineer: Android, iOS, Kotlin Multiplatform</title>
+<title>Hossam Atef | Senior Mobile Engineer, Android, iOS and KMP</title>
 <meta name="description" content="Senior mobile engineer in Cairo. 11 years of Android, iOS and Kotlin Multiplatform apps, from trucking and tourism to payments.">
 <link rel="canonical" href="https://hossam9k.github.io/">
 <meta property="og:type" content="website">
@@ -21,14 +21,50 @@
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script src="site.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "mainEntity": {
+  "@type": "Person",
+  "name": "Hossam Atef",
+  "jobTitle": "Senior Mobile Engineer",
+  "description": "Senior mobile engineer in Cairo with 11 years of Android, iOS and Kotlin Multiplatform apps.",
+  "url": "https://hossam9k.github.io/",
+  "image": "https://hossam9k.github.io/assets/hossam.jpg",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Cairo",
+   "addressCountry": "EG"
+  },
+  "knowsLanguage": [
+   "ar",
+   "en",
+   "it"
+  ],
+  "knowsAbout": [
+   "Android",
+   "iOS",
+   "Kotlin Multiplatform",
+   "Mobile architecture",
+   "AI-assisted development",
+   "Mobile security"
+  ],
+  "sameAs": [
+   "https://www.linkedin.com/in/hossam9k/",
+   "https://github.com/hossam9k"
+  ]
+ }
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="name" href="#main"><img src="assets/hossam.jpg" width="44" height="44" alt="">Hossam Atef</a>
+  <a class="name" href="#main"><img src="assets/hossam.jpg" width="44" height="44" alt=""><span>Hossam Atef<small>Senior Mobile Engineer</small></span></a>
   <nav aria-label="Page">
+    <a href="#work">Work</a>
     <a href="#experience">Experience</a>
-    <a href="#apps">Apps</a>
     <a href="#skills">Skills</a>
     <a href="#open-source">Open source</a>
     <a href="#contact">Contact</a>
@@ -39,19 +75,57 @@
   <section class="hero" aria-labelledby="headline">
     <div>
     <h1 id="headline">Android, iOS, and the code they share.</h1>
-    <p class="lead">I'm Hossam Atef, a senior mobile engineer in Cairo. In 11 years I've worked on apps for trucking, ride booking, learning, tourism, payments and fintech. I build with AI too, and I care about the product as much as the code.</p>
+    <p class="lead">I'm Hossam Atef, a senior mobile engineer in Cairo. For 11 years I've built apps, designed how they fit together, and helped the engineers around me do their best work. I build with AI too, and I care about the product as much as the code.</p>
     <p class="cta"><a class="button" href="mailto:hossam9k@gmail.com">Email me</a> <a href="assets/Hossam_Atef_CV.pdf">Download CV</a> <a href="https://www.linkedin.com/in/hossam9k/">LinkedIn</a></p>
     </div>
     <ul class="proof">
-      <li><strong>1M+ installs</strong> Klivvr, a fintech app. I rebuilt its Android app in three months.</li>
-      <li><strong>500K+ installs</strong> Visit Saudi, the official tourism app of Saudi Arabia.</li>
-      <li><strong>300+ pages</strong> My free book on mobile security, and the scanner built from it.</li>
+      <li><strong>1M+ installs</strong> on the biggest app I've worked on, which I rebuilt in three months.</li>
+      <li><strong>8 teams</strong> in trucking, ride booking, learning, tourism, payments and fintech.</li>
+      <li><strong>300+ pages</strong> in my free book on mobile security, and a scanner built from it.</li>
     </ul>
   </section>
 
+  <section id="work" aria-labelledby="h-work">
+    <h2 id="h-work">Selected work</h2>
+    <article class="feature">
+      <div>
+        <p class="meta">Areeb Technology, since 2025</p>
+        <h3>One set of rules for two apps</h3>
+        <p>An investment platform has to behave the same way on Android and iOS. I design the Kotlin Multiplatform modules that hold its business rules and data once, while each app keeps its own native screens.</p>
+        <p>I also brought specification-first AI development into production work, and added automatic checks that catch problems before code review.</p>
+      </div>
+      <div class="layers" role="img" aria-label="The Android and iOS apps each have native screens. Both sit on the same shared Kotlin code, which holds the business rules and the data.">
+        <span class="phone"><b>Android</b>native screens</span>
+        <span class="phone"><b>iOS</b>native screens</span>
+        <span class="shared"><b>Shared Kotlin code</b>business rules and data</span>
+      </div>
+    </article>
+    <ul class="cases" id="apps">
+      <li>
+        <p class="meta">Klivvr, fintech, 2022 to 2024</p>
+        <h3>Rebuilt in three months</h3>
+        <p>I rebuilt the Android app on a modern stack, shipped new features, and worked with the Central Bank of Egypt on security and compliance.</p>
+        <p class="stores"><strong>1M+ installs</strong> <a href="https://play.google.com/store/apps/details?id=com.klivvr.consumer" aria-label="Klivvr on Google Play">Google Play</a></p>
+      </li>
+      <li>
+        <p class="meta">Visit Saudi, tourism, 2024 to 2025</p>
+        <h3>A country's official tourism app</h3>
+        <p>I worked on features, speed and reliability across a very wide range of Android phones. I also led development of STAr, the Tourism Authority's staff and careers app.</p>
+        <p class="stores"><strong>500K+ installs</strong> <a href="https://play.google.com/store/apps/details?id=sa.gov.apps.sauditourism" aria-label="Visit Saudi on Google Play">Google Play</a> <a href="https://apps.apple.com/us/app/id818179871" aria-label="Visit Saudi on the App Store">App Store</a></p>
+      </li>
+      <li>
+        <p class="meta">Naqla, trucking, 2019 to 2022</p>
+        <h3>A truck marketplace from scratch</h3>
+        <p>I built the client app from an empty project, and overhauled the driver app while keeping the old one running for drivers on the road.</p>
+        <p class="stores"><strong>100K+ installs</strong> <a href="https://play.google.com/store/apps/details?id=org.naqla.nca" aria-label="Naqla client app on Google Play">Client</a> <a href="https://play.google.com/store/apps/details?id=org.naqla.driver" aria-label="Naqla driver app on Google Play">Driver</a></p>
+      </li>
+    </ul>
+    <p class="note">Install counts are from Google Play, December 2026.</p>
+  </section>
+
   <section id="experience" class="career" aria-labelledby="h-exp">
-    <div class="axis"><h2 id="h-exp">11 years, eight teams</h2><p class="scale" aria-hidden="true"><span>2016</span><span>2018</span><span>2020</span><span>2022</span><span>2024</span><span>2026</span></p></div>
-    <details class="job areeb">
+    <div class="axis"><h2 id="h-exp">Experience</h2><p class="scale" aria-hidden="true"><span>2016</span><span>2018</span><span>2020</span><span>2022</span><span>2024</span><span>2026</span></p></div>
+    <details class="job areeb" open>
       <summary><span class="who"><strong>Areeb Technology</strong><span>Senior Mobile Engineer, investment and loyalty</span></span><span class="lane" aria-hidden="true"><span class="bar"></span></span></summary>
       <p><span class="when">Nov 2025 to now</span> I build features and design the Kotlin Multiplatform modules that our Android and iOS apps share. I also work on architecture decisions, engineering standards, code review and mentoring.</p>
     </details>
@@ -73,7 +147,7 @@
     </details>
     <details class="job agm">
       <summary><span class="who"><strong>Abou Ghaly Motors</strong><span>Senior Android Engineer, ride booking</span></span><span class="lane" aria-hidden="true"><span class="bar"></span></span></summary>
-      <p><span class="when">Jul 2018 to Jun 2019</span> Features and fixes for London Cab Egypt and three other apps, and the payment gateway for two of them.</p>
+      <p><span class="when">Jul 2018 to Jun 2019</span> Features and fixes for London Cab Egypt (100K+ installs) and three other apps, and the payment gateway for two of them. London Cab Egypt is on <a href="https://play.google.com/store/apps/details?id=com.sixt.londoncab">Google Play</a> and the <a href="https://apps.apple.com/app/id936203097">App Store</a>.</p>
     </details>
     <details class="job nagwa">
       <summary><span class="who"><strong>Nagwa</strong><span>Android Engineer, education</span></span><span class="lane" aria-hidden="true"><span class="bar"></span></span></summary>
@@ -83,17 +157,6 @@
       <summary><span class="who"><strong>34MediaLabs</strong><span>Android Engineer, carpooling and services</span></span><span class="lane" aria-hidden="true"><span class="bar"></span></span></summary>
       <p><span class="when">Jun 2015 to Mar 2017</span> Led development of the GoGo carpooling app, and took the Laundry Locker app from design to release.</p>
     </details>
-  </section>
-
-  <section id="apps" aria-labelledby="h-apps">
-    <h2 id="h-apps">Apps I've worked on</h2>
-    <ul class="apps">
-      <li><h3>Klivvr</h3><p>Consumer fintech, licensed by the Central Bank of Egypt.</p><p class="installs">1M+ installs</p><p class="stores"><a href="https://play.google.com/store/apps/details?id=com.klivvr.consumer" aria-label="Klivvr on Google Play">Google Play</a></p></li>
-      <li><h3>Visit Saudi</h3><p>The Saudi Tourism Authority's official app.</p><p class="installs">500K+ installs</p><p class="stores"><a href="https://play.google.com/store/apps/details?id=sa.gov.apps.sauditourism" aria-label="Visit Saudi on Google Play">Google Play</a> <a href="https://apps.apple.com/us/app/id818179871" aria-label="Visit Saudi on the App Store">App Store</a></p></li>
-      <li><h3>Naqla</h3><p>A marketplace for booking trucks. Built the client app from scratch.</p><p class="installs">100K+ installs</p><p class="stores"><a href="https://play.google.com/store/apps/details?id=org.naqla.nca" aria-label="Naqla client app on Google Play">Client</a> <a href="https://play.google.com/store/apps/details?id=org.naqla.driver" aria-label="Naqla driver app on Google Play">Driver</a></p></li>
-      <li><h3>London Cab Egypt</h3><p>Airport and city rides. Added the payment gateway.</p><p class="installs">100K+ installs</p><p class="stores"><a href="https://play.google.com/store/apps/details?id=com.sixt.londoncab" aria-label="London Cab Egypt on Google Play">Google Play</a> <a href="https://apps.apple.com/app/id936203097" aria-label="London Cab Egypt on the App Store">App Store</a></p></li>
-    </ul>
-    <p class="note">Install counts are from Google Play, December 2026.</p>
   </section>
 
   <section id="skills" aria-labelledby="h-skills">
