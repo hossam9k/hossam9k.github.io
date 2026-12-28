@@ -1,6 +1,6 @@
 "use strict";
 
-// The 39 findings masaudit 0.9.1 reports for its demo app: [title, row as a banking app, row as a news app].
+// The 39 findings masaudit reports for its demo app: [title, row as a banking app, row as a news app].
 const FINDINGS = [
   ["Release build is debuggable", 0, 0],
   ["WebView ignores TLS certificate errors", 0, 0],
