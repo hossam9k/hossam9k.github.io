@@ -121,7 +121,7 @@ h3 { font-size: 19px; line-height: 1.35; }
 .facts { display: flex; gap: 36px; margin-top: 18px; }
 .facts dt { color: var(--soft); font-size: 14px; }
 .facts dd { font: 600 22px/1.3 var(--mono); }
-.cover img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.cover img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
 
 .meta { color: var(--soft); font-size: 15px; }
 .feature { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; border-top: 1px solid var(--line); padding: 28px 0 44px; }
