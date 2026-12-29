@@ -6,7 +6,7 @@ const FINDINGS = [
   ["WebView ignores TLS certificate errors", 0, 0],
   ["Workflow with secrets checks out the pull request's code", 0, 0],
   ["Cleartext (plain HTTP) traffic is allowed", 0, 0],
-  ["User-installed CAs are trusted in release", 0, 0],
+  ["User-installed CAs are trusted in release", 0, 1],
   ["Untrusted event text is pasted into a run script", 0, 0],
   ["App Transport Security is turned off", 0, 0],
   ["AES in ECB mode, or with no mode named", 0, 0],
@@ -45,7 +45,7 @@ const FINDINGS = [
 const ROWS = ["Fix before release", "Fix soon", "Check by hand", "Hardening to plan", "Not needed"];
 const SUMMARY = {
   banking: "As a banking app: 10 findings block the release, and 14 protections go on the plan.",
-  news: "As a news app: 8 findings block the release, and 18 aren't needed at all.",
+  news: "As a news app: 7 findings block the release, and 18 aren't needed at all.",
 };
 
 const board = document.getElementById("board");
