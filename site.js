@@ -4,7 +4,7 @@
 const FINDINGS = [
   ["Release build is debuggable", 0, 0],
   ["WebView ignores TLS certificate errors", 0, 0],
-  ["pull_request_target workflow checks out the pull request's code", 0, 0],
+  ["Workflow with secrets checks out the pull request's code", 0, 0],
   ["Cleartext (plain HTTP) traffic is allowed", 0, 0],
   ["User-installed CAs are trusted in release", 0, 0],
   ["Untrusted event text is pasted into a run script", 0, 0],
